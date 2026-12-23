@@ -20,7 +20,7 @@ Selected Publications & Datasets
 
 Connect & Collaborate
 
-• 🏢 Commercial AI Data & Edge Consulting: PT. Artha Mandiri Sejahtera (artha.agastya@gmail.com)
+• 🏢 Commercial AI Data & Edge Consulting: Sleepy Neuron Labs (artha.agastya@gmail.com)
 • 🤗 Hugging Face Models & Datasets: huggingface.co/arthaagastya
 • 🎓 Google Scholar: Citations & Publications (h-index 9)
 • 🔬 ORCID: 0000-0002-8739-5767
