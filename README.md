@@ -1,6 +1,6 @@
 I Made Artha Agastya, Ph.D.
 
-Principal AI Scientist & Founder @ [YOUR COMPANY NAME]
+Principal AI Scientist & Founder @ PT. Artha Mandiri Sejahtera
 Computer Vision (Edge Distillation & Augmentation) • Indonesian NLP Transformers • EEG Brain-Computer Interfaces
 📍 Yogyakarta, Indonesia | 🎓 Ph.D. in Computer Science (Taylor's University) | ✈️ Former Chief of Aircraft Systems Engineering
 I bridge peer-reviewed AI research (430+ citations, h-index 9) and production-grade AI systems. My work focuses on compressing deep vision models for edge deployment, building high-signal Indonesian post-training datasets, and decoding real-time neural signals for robotic control.
@@ -20,7 +20,7 @@ Selected Publications & Datasets
 
 Connect & Collaborate
 
-• 🏢 Commercial AI Data & Edge Consulting: [YOUR COMPANY NAME] ([artha.agastya@gmail.com])
+• 🏢 Commercial AI Data & Edge Consulting: PT. Artha Mandiri Sejahtera (artha.agastya@gmail.com)
 • 🤗 Hugging Face Models & Datasets: huggingface.co/arthaagastya
 • 🎓 Google Scholar: Citations & Publications (h-index 9)
 • 🔬 ORCID: 0000-0002-8739-5767
