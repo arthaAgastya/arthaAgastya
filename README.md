@@ -14,10 +14,10 @@
 </p>
 
 <p align="center">
-  I bridge peer-reviewed AI research (<strong>430+ citations, h-index 9</strong>) and production-grade AI systems — compressing deep vision models for edge deployment, building high-signal Indonesian post-training datasets, and decoding real-time neural signals for robotic control.
+  I bridge peer-reviewed AI research and production-grade AI systems — compressing deep vision models for edge deployment, building high-signal Indonesian post-training datasets, and decoding real-time neural signals for robotic control.
 </p>
 
-> 📌 Citation/h-index figures are time-sensitive — refresh the badge values periodically (or swap in a dynamic Google-Scholar badge) so they don't go stale.
+> 📌 Citation/h-index badges show last-recorded metrics (updated manually in `scholar.json`). Google Scholar has no public API, so a fully live badge requires a hosted refresh + your Scholar profile ID — share it and I can wire up a GitHub Action. (If you don't need auto-refresh, these static badges work as-is.)
 
 ---
 
@@ -86,8 +86,8 @@
 
 - 🏢 **Commercial AI Data & Edge consulting** — Sleepy Neuron Laboratory (`artha.agastya@gmail.com`)
 - 🤗 **Hugging Face** — [huggingface.co/arthaagastya](https://huggingface.co/arthaagastya)
-- 💼 **LinkedIn** — [connect here](https://www.linkedin.com/in/YOUR-HANDLE)
-- 🎓 **Google Scholar** — citations & publications
+- 💼 **LinkedIn** — [artha-agastya](https://www.linkedin.com/in/artha-agastya/)
+- 🎓 **Google Scholar** — citations & publications ([add your scholar.google.com profile ID to `scholar.json`])
 - 🔬 **ORCID** — [0000-0002-8739-5767](https://orcid.org/0000-0002-8739-5767)
 
 ---
