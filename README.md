@@ -54,8 +54,6 @@
 | Computer Vision & Edge | **Knowledge Distillation in Object Detection for Resource-Constrained Edge Computing** | 2025 |
 | Computer Vision & Agriculture | **Data Augmentation for Automated Classification** | 2020 |
 
-> 📌 *The sarcasm paper is in* Edumatic *Vol. 10, No. 1, pp. 60–69 (DOI* `10.29408/edumatic.v10i1.33724`*); the EEG dataset appeared in* Data in Brief *(2021);* Data Augmentation for Automated Classification *is in* Computers and Electronics in Agriculture *(128+ citations). Add DOI/arXiv/Scholar links as available — blank years are left blank rather than invented.*
-
 ---
 
 ## 🎬 Current focus (2026)
