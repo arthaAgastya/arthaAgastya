@@ -17,8 +17,6 @@
   I bridge peer-reviewed AI research and production-grade AI systems — compressing deep vision models for edge deployment, building high-signal Indonesian post-training datasets, and decoding real-time neural signals for robotic control.
 </p>
 
-> 📌 Citation/h-index badges show last-recorded metrics (updated manually in `scholar.json`). Google Scholar has no public API, so a fully live badge requires a hosted refresh + your Scholar profile ID — share it and I can wire up a GitHub Action. (If you don't need auto-refresh, these static badges work as-is.)
-
 ---
 
 ## 🧭 What I do
