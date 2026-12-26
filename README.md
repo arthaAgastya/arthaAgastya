@@ -7,10 +7,10 @@
 
 <p align="center">
   <img alt="Location" src="https://img.shields.io/badge/📍%20Yogyakarta%2C%20Indonesia-0077B5">
-  <img alt="PhD" src="https://img.shields.io/badge/PhD-Computer%20Science%20(Taylor's%20University)-6A0DAD">
+  <img alt="PhD" src="https://img.shields.io/badge/PhD-Computer%20Science%20(Taylor's%20University)-D32F2F?labelColor=222222">
   <img alt="Citations" src="https://img.shields.io/badge/🔖%20430%2B%20citations-007A33">
   <img alt="h-index" src="https://img.shields.io/badge/h--index%209-FF8C00">
-  <img alt="Former" src="https://shields.io✈️%20Amikom%20University%20Assistant%20Professor-555555">
+  <img alt="Work" src="https://img.shields.io/badge/Lecturer-Assistant%20Professor%20(Amikom%20University)-6A0DAD?labelColor=222222">
 
 </p>
 
@@ -32,16 +32,14 @@
 
 ## 📄 Selected Publications
 
-| Topic | Title | Year | Venue / Note |
-|-------|-------|------|--------------|
-| Indonesian NLP | **Mitigating Class Imbalance in Indonesian Sarcasm Detection: A Cross-Platform Transformer Study** | 2026 | *Edumatic*, Vol. 10, No. 1, pp. 60–69 — DOI `10.29408/edumatic.v10i1.33724` |
-| EEG & BCI | **EEG Emotion Recognition using Deep Neural Network in Virtual Reality Environments** | 2024 | — |
-| EEG & BCI | **Deep Learning for Motor Imagery Classification on EEG Signals** | 2024 | — |
-| EEG Dataset | **EEG Dataset under Rest and Executive Function Task** | 2021 | *Data in Brief* |
-| Computer Vision & Edge | **Knowledge Distillation in Object Detection for Resource-Constrained Edge Computing** | — | — |
-| Computer Vision & Agriculture | **Data Augmentation for Automated Classification** | — | *Computers and Electronics in Agriculture* (128+ citations) |
-
-> 📌 *Add DOI / arXiv / Scholar links in the "Venue / Note" column as available — I've left them blank rather than invent citations.*
+| Topic | Title | Year | 
+|-------|-------|------|
+| Indonesian NLP | **Mitigating Class Imbalance in Indonesian Sarcasm Detection: A Cross-Platform Transformer Study** | 2026 | 
+| EEG & BCI | **EEG Emotion Recognition using Deep Neural Network in Virtual Reality Environments** | 2024 | 
+| EEG & BCI | **Deep Learning for Motor Imagery Classification on EEG Signals** | 2024 | 
+| EEG Dataset | **EEG Dataset under Rest and Executive Function Task** | 2021 | 
+| Computer Vision & Edge | **Knowledge Distillation in Object Detection for Resource-Constrained Edge Computing** | 2025 |
+| Computer Vision & Agriculture | **Data Augmentation for Automated Classification** | 2020 | 
 
 ---
 
