@@ -10,7 +10,8 @@
   <img alt="PhD" src="https://img.shields.io/badge/PhD-Computer%20Science%20(Taylor's%20University)-6A0DAD">
   <img alt="Citations" src="https://img.shields.io/badge/🔖%20430%2B%20citations-007A33">
   <img alt="h-index" src="https://img.shields.io/badge/h--index%209-FF8C00">
-  <img alt="Former" src="https://img.shields.io/badge/✈️%20Former%20Chief%20Aircraft%20Systems%20Engineering-555555">
+  <img alt="Former" src="https://shields.io✈️%20Amikom%20University%20Assistant%20Professor-555555">
+
 </p>
 
 <p align="center">
