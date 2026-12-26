@@ -1,7 +1,7 @@
 <h1 align="center">I Made Artha Agastya, Ph.D.</h1>
 
 <p align="center">
-  <strong>Principal AI Scientist &amp; Founder @ PT. Artha Mandiri Sejahtera</strong><br>
+  <strong>Principal AI Scientist &amp; Founder @ Sleepy Neuron Laboratory</strong><br>
   Computer Vision (Edge Distillation &amp; Augmentation) • Indonesian NLP Transformers • EEG Brain-Computer Interfaces
 </p>
 
@@ -33,7 +33,6 @@
 
 | Topic | Title | Year | Venue / Note |
 |-------|-------|------|--------------|
-| Audio & Signal Runtime Stability | **PATSE: PyTorch-Native Polar Encoding for Runtime Stability in Audio Processing** | 2026 | — |
 | Indonesian NLP | **Mitigating Class Imbalance in Indonesian Sarcasm Detection: A Cross-Platform Transformer Study** | 2026 | *Edumatic*, Vol. 10, No. 1, pp. 60–69 — DOI `10.29408/edumatic.v10i1.33724` |
 | EEG & BCI | **EEG Emotion Recognition using Deep Neural Network in Virtual Reality Environments** | 2024 | — |
 | EEG & BCI | **Deep Learning for Motor Imagery Classification on EEG Signals** | 2024 | — |
@@ -60,7 +59,7 @@
 
 ## 🤝 Connect & Collaborate
 
-- 🏢 **Commercial AI Data & Edge Consulting** — Sleepy Neuron Labs (`artha.agastya@gmail.com`)
+- 🏢 **Commercial AI Data & Edge Consulting** — Sleepy Neuron Laboratory (`artha.agastya@gmail.com`)
 - 🤗 **Hugging Face** — [huggingface.co/arthaagastya](https://huggingface.co/arthaagastya)
 - 🎓 **Google Scholar** — citations & publications (h-index 9)
 - 🔬 **ORCID** — [0000-0002-8739-5767](https://orcid.org/0000-0002-8739-5767)
@@ -68,5 +67,5 @@
 ---
 
 <p align="center">
-  <sub>Built with 🇮🇩 by I Made Artha Agastya, Ph.D. · PT. Artha Mandiri Sejahtera</sub>
+  <sub>Built with 🇮🇩 by I Made Artha Agastya, Ph.D. · Sleepy Neuron Laboratory</sub>
 </p>
